@@ -1,0 +1,25 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-makechrootpkg"
+kind = "build-system"
+version = "0.1.0"
+format = "cargo"
+id = "sigmaos-makechrootpkg"
+license = "GPL-3.0-or-later"
+description = "Clean-chroot package builder: chroot spec, bind-mount plan, makepkg execution plan, cleanup — inspired by chroot build isolation"
+
+[component.metadata]
+category = "packaging"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["chroot", "reproducible", "build"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "unit tests in src/lib.rs"
