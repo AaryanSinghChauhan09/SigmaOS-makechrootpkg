@@ -6,7 +6,7 @@ Clean-chroot package builder: chroot spec, bind-mount plan, makepkg execution pl
 
 SigmaOS-makechrootpkg is a SigmaOS component. **Kind:** build-system · **Category:** packaging
 
-**Provides:** `chroot` `reproducible` `build`
+**Provides:** `chroot`, `reproducible`, `build`
 
 **Depends on:** (none)
 
