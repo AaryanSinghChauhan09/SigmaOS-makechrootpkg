@@ -6,7 +6,7 @@ reproducible package builds, Arch `makechrootpkg`-style.
 
 - **Category:** Development / Packaging
 - **Language:** Rust
-- **Provides:** `sigmaos-makechrootpkg`
+- **Provides:** `chroot`, `reproducible`, `build`
 
 ## CLI
 
