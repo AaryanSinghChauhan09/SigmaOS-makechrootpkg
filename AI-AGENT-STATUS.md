@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-makechrootpkg
 - **Description:** Clean-chroot package builder: chroot spec, bind-mount plan, makepkg execution plan, cleanup — inspired by chroot build isolation
-- **Implementation:** Rust — 2 source file(s), ~484 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 2 source file(s), ~484 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Beta
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: normalize provides formatting to generator convention (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
