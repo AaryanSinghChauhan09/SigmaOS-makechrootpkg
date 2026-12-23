@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-makechrootpkg"
+name = "SigmaOS-makechrootpkg"
 kind = "build-system"
 version = "0.1.0"
 format = "cargo"
